@@ -1,0 +1,487 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 100px;
+    background: linear-gradient(to right, white,rgb(43, 74, 78));
+    height: 12vh;
+    }
+#navbar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+
+}
+#navbar li{
+    list-style: none;
+    padding: 0 20px;
+    margin-top: 15px;
+}
+#navbar li a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color:#fff; 
+    transition: 0.3s ease;
+}
+#navbar li a:hover{
+    color:rgb(110, 197, 197);
+    font-size: 18px;
+}
+
+#mobile{
+    display: none;
+}
+#navbar #close{
+    display: none;
+}
+
+
+
+
+
+
+/*banner section*/
+
+.banner_section{
+    background-image: url("images/banner.jpeg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 90vh;
+
+}
+
+.banner_section .carousel-item{
+    padding: 3rem 0;
+    height: 90vh;
+}
+
+.banner_section .carousel-caption{
+    top:30%;
+    bottom: 0;
+    padding-right: 15%;
+    text-align: right;
+    width: 100%;
+
+}
+.banner_section .carousel-caption h1{
+    color: 132043;
+    display: inline;
+    font-size: 40px;
+    font-weight: 900;
+
+}
+.banner_section .carousel-caption h3{
+    color: 1F4172;
+    display: inline;
+    font-size: 30px;
+    font-weight: 600;
+
+}
+.banner_section .carousel-caption p{
+    color: #8f5757;
+    display: inline;
+    font-size: 24px;
+    font-weight: 500;
+
+}
+
+
+.banner_section .carousel-caption .main-btn{
+position: relative;
+color: #fff;
+background-color: 005F99;
+z-index:1;
+overflow: hidden;
+border: 2px solid 00EAD3 ;
+border: 4px;
+padding: 1rem 3.5rem;
+font-size:0.8rem ;
+font-weight: 500;
+margin-top: 1.5rem;
+letter-spacing: 0.2rem;
+}
+.banner_section .carousel-caption .main-btn:hover{
+    background-color:#fff;
+    color: 005F99;  
+  
+
+}
+
+/*brands we are offering--feature section*/
+
+.feature_section h5{
+    text-align: center;
+    color:1F4172;
+    font-size: 30px;
+    font-weight: 600;
+}
+.feature_section p{
+    text-align: center;
+    color:#8f5757;
+    font-size: 20px;
+    font-weight: 200
+}
+.feature_section .feature-box{
+    background-color: transparent;
+    
+    height: 30vh;
+    padding:  0;
+    transition: all 0.3s;
+}
+
+ .feature-icon-border{
+    background-color: transparent;
+    border-radius: 4px;
+    
+  
+    padding: rem;
+    display: inline-block;
+
+}
+.feature_section .feature-box .feature-icon{
+    height: 5.5rem;
+    width: 5.5rem; 
+    border:none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.feature_section .feature-box .features-icon img{
+    height: 25vh;
+    width: 85%;
+}
+.feature_section .feature-box h3{
+    margin-top: 1.5rem;
+    color:132043 ;
+}
+.feature_section .feature-box:hover{
+    background: linear-gradient(to right, white,rgb(40, 69, 73));
+}
+.feature_section .feature-box h3:hover{
+color: black;
+}
+
+/*about section*/
+.landing_about_section{
+    background-image: url('images/about.png');
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 2.5rem 0;
+    height: 100vh;
+}
+.landing_about_section h2{
+    text-align: center;
+    color:1F4172;
+    font-size: 30px;
+    font-weight: 600;
+}
+.landing_about_section p{
+
+text-align: justify;
+    color:#8f5757;
+    font-size: 20px;
+    font-weight: 200;
+
+}
+
+.landing_about_section .about-details .main-btn{
+    position: relative;
+    color: #fff;
+    background-color: 005F99;
+    z-index:1;
+    overflow: hidden;
+    border: 2px solid 00EAD3 ;
+    border: 4px;
+    padding: 1rem 3.5rem;
+    font-size:1rem ;
+    font-weight: 400;
+    margin-top: 1.5rem;
+    letter-spacing: 0.2rem;
+    }
+    .landing_about_section .about-details .main-btn:hover{
+        background-color:#fff;
+        color: 005F99;  
+          
+    }
+
+    /*trending products*/
+    #product1{
+        text-align: center;
+
+    }
+    #product1 .pro-container{
+        display: flex;
+        justify-content: space-between;
+        padding-top: 20px;
+        flex-wrap: wrap;
+    }
+#product1 .pro{
+    width:23%;
+    min-width: 250px;
+    height: 60vh;
+    padding: 10px 12px;
+    border: 1px solid #a9ddaf;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 20px 20px 30px rgba(0, 0, 0, 0.02);
+    margin: 15px 0;
+    transition: 0.2s;
+    position: relative;
+}
+#product1 .pro:hover{
+    box-shadow: 20px 20px 30px rgba(216, 41, 41, 0.06) ;
+
+}
+#product1 .pro img{
+    width: 100%;
+    height: 40vh;
+    border-radius: 20px;
+}
+#product1 .pro .des{
+    text-align: start;
+    padding: 10px 0;
+ }
+ #product1 .pro .des span{
+    color: #606063;
+    font-size: 12px;
+
+ }
+ #product1 .pro .des h5{
+    padding-top: 7px;
+    color: #1a1a1a;
+    font-size: 14px;
+ }
+ #product1 .pro .des i{
+    font-size: 12px;
+    color: rgba(243, 181, 25);
+ }
+ #product1 .pro .des h4{
+    padding-top: 7px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #088178 ;
+ }
+
+ #product1 .pro .bi-cart {
+    width: 30px;
+    height: 30px;
+    line-height: 40px;
+ 
+   background-color: #e8f6ea;
+   font-weight: 500;
+   color: #088178;
+   border: 1px solid #cce7d0;
+position: absolute;
+bottom: 20px;
+right: 10px;
+}
+#product1 .pro .bi-cart:hover{
+    color:  #771616;
+}
+#sm-banner{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding-right: 5%;
+}
+#sm-banner .banner-box{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+   
+    background-image: url('images/ban3.jpg');
+    width: 500px;
+    height: 50vh;
+    background-size: cover;
+    background-position: center;
+    padding: 30px;
+
+}
+
+#sm-banner .banner-box2{
+    background-image: url('images/ban.jpg');
+
+}
+#sm-banner h4 {
+font-size: 20px;
+font-weight: 300;
+color: #fff;
+}
+
+
+
+#sm-banner h3 {
+font-size: 28px;
+font-weight: 800;
+color: #fff;
+}
+#sm-banner span{
+    font-size: 14px;
+    font-weight: 500;
+    color: #fff;
+    padding-bottom:15px;
+    }
+    
+#sm-banner  .banner-box  .white{
+    position: relative;
+    color: #fff;
+    background-color: 005F99;
+
+    overflow: hidden;
+    border: 2px solid 00EAD3 ;
+    border-radius: 5px;
+    padding: 10px 30px;
+    font-size: 15px ;
+    font-weight: 400;
+    height: 50px;
+    margin-top: 1.5rem;
+    letter-spacing: 0.2rem;
+    justify-content: center;
+    }
+#sm-banner  .banner-box:hover button{
+        background-color:#fff;
+        color: 005F99; 
+        border: none;
+        justify-content: center;
+
+    }
+
+
+    #banner3{
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        padding: 30px 80px;
+    }
+
+#banner3 .banner-box{ 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+   
+    background-image: url('images/ban4.jpg');
+    
+    width: 30%;
+    height: 30vh;
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+#banner3 .banner-box2{
+    background-image: url('images/ban5.jpg');
+    
+
+}
+#banner3 .banner-box3{
+    background-image: url('images/s1.jpg');
+
+}
+
+
+
+#banner3 h3 {
+    color: rgb(14, 15, 15);
+    font-weight: 600;
+    font-size: 22px;
+
+}
+#banner3 h4{
+    color: #771616;
+    font-weight: 500;
+    font-size: 15px;
+
+}
+
+footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background: rgb(40, 69, 73);
+}
+
+footer .col{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 20px;
+    margin-left: 11%;
+
+}
+
+footer .logo{
+    margin-bottom: 40px;
+
+}
+footer h2{
+    font-size:30px ;
+    color: aquamarine;
+}
+footer .bye{
+    margin-top: 100px;
+}
+footer .hello{
+    margin-top: 100px;
+}
+
+footer h4{
+    font-size: 30px;
+    padding-bottom:20px ;
+    color: aqua;
+}
+
+footer p{
+    font-size: 13px;
+    margin:0 0 8px 0;
+    color:#fff;
+
+}
+
+
+footer a{
+    font: 30px;
+    text-decoration: none;
+    color:#fff;
+    margin-bottom :10px ;
+    transition: 0.3s ease;
+}
+footer .follow{
+    margin-top: 20px ;
+}
+footer .follow i {
+    color: #771616;
+    padding-right: 4px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+footer .follow i:hover{
+    color: aqua;
+}
+footer  a:hover{
+    color: aqua;
+    font-size: 30.5px;
+}
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,310 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/*navbar css*/
+
+
+
+
+#header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 100px;
+    background: linear-gradient(to right, white,rgb(43, 74, 78));
+    height: 12vh;
+    }
+#navbar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+
+}
+#navbar li{
+    list-style: none;
+    padding: 0 20px;
+    margin-top: 15px;
+}
+#navbar li a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color:#fff; 
+    transition: 0.3s ease;
+}
+#navbar li a:hover{
+    color:rgb(110, 197, 197);
+    font-size: 18px;
+}
+
+#mobile{
+    display: none;
+}
+#navbar #close{
+    display: none;
+}
+
+
+
+
+/*banner section*/
+#page-header{
+    background-image: url('about.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+padding: 160px 14px;
+
+}
+#page-header h2{
+    color: #fff;
+    font-weight: 300;
+}
+#page-header h3{
+    background-color: none;
+    color: #fff;
+}
+/* about us css */
+#about{
+    margin-top: 10%;
+}
+
+.about-1{
+    margin: 50px;
+    padding: 5px;
+}
+.about-1 h1{
+    text-align: center;
+    color: rgb(40, 69, 73);
+    font-weight: bold;
+}
+.about-1 p{
+    text-align: center;
+    padding: 3px;
+    color: black;
+}
+.container{
+    margin-bottom: 20px;
+    margin-top: 20px;
+    background-color: azure;
+    padding: 80px, 30px;
+    box-shadow: 0 0 9px rgb(0, 0, .6);
+}
+
+
+.about-item{
+    margin-bottom: 20px;
+    margin-top: 20px;
+    background-color: azure;
+    padding: 80px, 30px;
+    box-shadow: 0 0 9px rgb(0, 0, .6);
+}
+.about-item i{
+    font-size: 43px;
+    margin: 0;
+}
+.about-item h3{
+    font-size: 25px ;
+    margin-bottom: 10px;
+}
+.about-item hr{
+    width: 40px ;
+    height: 3px ;
+    background-color: beige;
+    margin: 0 auto;
+    border: none;
+
+}
+.about-item p{
+    margin-top: 20px ;
+}
+.about-item :hover{
+    background-color: blue;
+    /* transition: all 400ms ease-in-out;
+    color: bisque; */
+
+}
+.about-item  :hover i,
+.about-item  :hover h3
+.about-item  :hover p{
+    color: bisque;}
+
+.about-item :hover hr{
+background-color: bisque;
+}
+.about-item :hover svg{
+transform: translateY(-20px) ;
+}
+.about-item  :hover i,
+.about-item  :hover h3
+.about-item  :hover hr{
+    transition: all 400ms ease-in-out;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background: rgb(40, 69, 73);
+    margin-top: 5%;
+}
+
+footer .col{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 20px;
+    margin-left: 11%;
+
+}
+
+footer .logo{
+    margin-bottom: 40px;
+
+}
+footer h2{
+    font-size:30px ;
+    color: aquamarine;
+}
+footer .bye{
+    margin-top: 100px;
+}
+footer .hello{
+    margin-top: 100px;
+}
+
+footer h4{
+    font-size: 30px;
+    padding-bottom:20px ;
+    color: aqua;
+}
+
+footer p{
+    font-size: 13px;
+    margin:0 0 8px 0;
+    color:#fff;
+
+}
+
+
+footer a{
+    font: 30px;
+    text-decoration: none;
+    color:#fff;
+    margin-bottom :10px ;
+    transition: 0.3s ease;
+}
+footer .follow{
+    margin-top: 20px ;
+}
+footer .follow i {
+    color: #771616;
+    padding-right: 4px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+footer .follow i:hover{
+    color: aqua;
+}
+footer  a:hover{
+    color: aqua;
+    font-size: 30.5px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
